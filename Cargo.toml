@@ -1,0 +1,13 @@
+[package]
+name = "discord-music-linker"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+env_logger = "0.11.8"
+log = "0.4.28"
+odesli-rs = "5.2.1"
+regex = "1.11.3"
+serenity = "0.12.4"
+tokio = { version = "1.47", features = ["full"] }
+url = "2.5.7"
